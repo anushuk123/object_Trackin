@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+supervision
+torch
+torchvision
+tqdm
+numpy>=2.0
+matplotlib
+pandas
